@@ -4,16 +4,18 @@
 
 本版记住上一次调整的游戏窗口大小，修正双人和宠物经验分配、部分关卡的掉落及灵魂奖励。已有安装可复用高清图包和存档。
 
-## 下载启动器 1.0.1
+## 下载启动器 1.0.2
 
-已安装启动器 1.0.0 的玩家可直接点「更新启动器」。如果用的是游戏 0.12.6 附带的旧启动器，请从下表下载并替换一次。
+从 1.0.2 起，启动时发现新版会倒计时 3 秒，然后自动下载、校验并重启。倒计时或下载期间可点「稍后更新」继续检查游戏。
+
+Windows 旧版若提示「请先将启动器恢复原名」，可直接下载 1.0.2 替换旧启动器，或将旧文件改回 `ZMXY-Launcher-Windows.exe` 再点「更新启动器」。新版会保留中文名和浏览器添加的 `(1)`，无需重装游戏。如果用的是游戏 0.12.6 附带的旧启动器，也请从下表下载并替换一次。
 
 | 系统 | 下载 | 首次使用 |
 | --- | --- | --- |
-| Windows x64 | [Windows 启动器](https://github.com/kalanyang/zmxy-remake-releases/releases/download/launcher-v1.0.1/ZMXY-Launcher-Windows.exe) | 双击运行，选择游戏专用目录，点「保存并检查」后安装。 |
-| macOS 12 及以上，Intel 和 Apple 芯片 | [Mac 通用启动器（DMG）](https://github.com/kalanyang/zmxy-remake-releases/releases/download/launcher-v1.0.1/ZMXY-Launcher-macOS.dmg) | 打开 DMG，把左侧启动器拖到右侧「应用程序」，复制完成后推出磁盘映像，再从「应用程序」打开启动器。 |
+| Windows x64 | [Windows 启动器](https://github.com/kalanyang/zmxy-remake-releases/releases/download/launcher-v1.0.2/ZMXY-Launcher-Windows.exe) | 双击运行，选择游戏专用目录，点「保存并检查」后安装。 |
+| macOS 12 及以上，Intel 和 Apple 芯片 | [Mac 通用启动器（DMG）](https://github.com/kalanyang/zmxy-remake-releases/releases/download/launcher-v1.0.2/ZMXY-Launcher-macOS.dmg) | 打开 DMG，把左侧启动器拖到右侧「应用程序」，复制完成后推出磁盘映像，再从「应用程序」打开启动器。 |
 
-[更新日志和历史版本](https://github.com/kalanyang/zmxy-remake-releases/releases) · [启动器 SHA-256](https://github.com/kalanyang/zmxy-remake-releases/releases/download/launcher-v1.0.1/SHA256SUMS.txt)
+[更新日志和历史版本](https://github.com/kalanyang/zmxy-remake-releases/releases) · [启动器 SHA-256](https://github.com/kalanyang/zmxy-remake-releases/releases/download/launcher-v1.0.2/SHA256SUMS.txt)
 
 首次安装建议预留 20 GB 空间。请下载上表中的启动器。Release 下的 `.bin` 分块由启动器自动组装，GitHub 的 Source code 压缩包不含游戏。Mac 启动器和游戏尚未通过 Apple 公证。如系统阻止打开，请保留系统安全设置。
 
