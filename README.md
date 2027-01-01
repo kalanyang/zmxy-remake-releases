@@ -1,8 +1,12 @@
 # 造梦西游 · 高清重制版
 
-**[游戏 0.12.7 正式版](https://github.com/kalanyang/zmxy-remake-releases/releases/tag/v0.12.7)**　·　[更新记录](https://github.com/kalanyang/zmxy-remake-releases/releases)
+**[游戏 0.13.0 正式版](https://github.com/kalanyang/zmxy-remake-releases/releases/tag/v0.13.0)**　·　[更新记录](https://github.com/kalanyang/zmxy-remake-releases/releases)
 
-本版记住上一次调整的游戏窗口大小，修正双人和宠物经验分配、部分关卡的掉落及灵魂奖励。已有安装可复用高清图包和存档。
+按 **F10 → 玩法** 可在简单、普通、困难和地狱之间切换。存档扩至 20 个，联机房主可开启双倍小怪和队友协作。
+
+新增六款动态头衔。通关后在 **任务 → 活动任务** 领取，旧档已有的通关记录也算。第一页为广寒宫、挑战后羿的传说头衔，第二页为四款「造梦重启」头衔。
+
+已有玩家请保存进度、退出游戏，用启动器增量更新。**联机双方及独立服务器需一起更新到 0.13.0。**
 
 ## 下载启动器 1.0.2
 
@@ -39,11 +43,11 @@ Windows 旧版若提示「请先将启动器恢复原名」，可直接下载 1.
 
 请从此仓库获取启动器。启动器用内置公钥验证更新清单签名，再校验分块和完整文件的 SHA-256。[查看签名公钥](release.pub)
 
-## 独立服务器 0.12.7
+## 独立服务器 0.13.0
 
-[Windows x64](https://github.com/kalanyang/zmxy-remake-releases/releases/download/v0.12.7/ZMXY-HD-Server-0.12.7-win-x64.zip)　·　[Linux x64](https://github.com/kalanyang/zmxy-remake-releases/releases/download/v0.12.7/ZMXY-HD-Server-0.12.7-linux-x64.tar.gz)　·　[校验文件](https://github.com/kalanyang/zmxy-remake-releases/releases/download/v0.12.7/SHA256SUMS.txt)
+[Windows x64](https://github.com/kalanyang/zmxy-remake-releases/releases/download/v0.13.0/ZMXY-HD-Server-0.13.0-win-x64.zip)　·　[Linux x64](https://github.com/kalanyang/zmxy-remake-releases/releases/download/v0.13.0/ZMXY-HD-Server-0.13.0-linux-x64.tar.gz)　·　[校验文件](https://github.com/kalanyang/zmxy-remake-releases/releases/download/v0.13.0/SHA256SUMS.txt)
 
-仅自行开服时需要下载。更新前请备份存档和配置，服务器和两位玩家的客户端请一起升级到 0.12.7。
+仅自行开服时需要下载。更新前请备份存档和配置。
 
 ## 使用范围
 
